@@ -1,0 +1,4 @@
+pandas>=2.0
+numpy
+sqlalchemy
+psycopg2-binary
